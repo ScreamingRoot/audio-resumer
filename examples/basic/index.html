@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>audio-resumer Example</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      margin: 10px 5px;
+      cursor: pointer;
+    }
+    .status {
+      margin: 20px 0;
+      padding: 15px;
+      background: #f5f5f5;
+      border-radius: 5px;
+    }
+    .status-item {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>audio-resumer Example</h1>
+  
+  <p>This example demonstrates automatic AudioContext management:</p>
+  <ul>
+    <li>AudioContext is unlocked on first user interaction</li>
+    <li>AudioContext is suspended when page is hidden</li>
+    <li>AudioContext is resumed when page becomes visible</li>
+  </ul>
+
+  <div class="status">
+    <div class="status-item"><strong>AudioContext State:</strong> <span id="state">-</span></div>
+    <div class="status-item"><strong>Page Visibility:</strong> <span id="visibility">-</span></div>
+  </div>
+
+  <button id="play">Play Tone</button>
+  <button id="stop">Stop Tone</button>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

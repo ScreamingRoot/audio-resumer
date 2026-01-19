@@ -1,0 +1,47 @@
+{
+  "name": "audio-resumer",
+  "version": "0.0.1",
+  "description": "Automatic AudioContext management for Web Audio API - handles autoplay policy and page visibility",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./types/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "types"
+  ],
+  "keywords": [
+    "audio",
+    "web-audio-api",
+    "audiocontext",
+    "autoplay",
+    "visibility",
+    "suspend",
+    "resume"
+  ],
+  "author": "Screaming Root",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ScreamingRoot/audio-resumer.git"
+  },
+  "homepage": "https://github.com/ScreamingRoot/audio-resumer#readme",
+  "bugs": {
+    "url": "https://github.com/ScreamingRoot/audio-resumer/issues"
+  },
+  "scripts": {
+    "build": "esbuild src/index.js --bundle --format=esm --outfile=dist/index.js --minify --target=es2022 && npm run type-check",
+    "type-check": "tsc --noEmit",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "esbuild": "^0.19.0",
+    "typescript": "^5.3.0"
+  }
+}
